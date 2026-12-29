@@ -1,0 +1,52 @@
+{
+  "dataset": "Breast Cancer Wisconsin (Diagnostic)",
+  "source": "UCI Machine Learning Repository, bundled with scikit-learn",
+  "rows": 569,
+  "features": 30,
+  "feature_names": [
+    "mean radius",
+    "mean texture",
+    "mean perimeter",
+    "mean area",
+    "mean smoothness",
+    "mean compactness",
+    "mean concavity",
+    "mean concave points",
+    "mean symmetry",
+    "mean fractal dimension",
+    "radius error",
+    "texture error",
+    "perimeter error",
+    "area error",
+    "smoothness error",
+    "compactness error",
+    "concavity error",
+    "concave points error",
+    "symmetry error",
+    "fractal dimension error",
+    "worst radius",
+    "worst texture",
+    "worst perimeter",
+    "worst area",
+    "worst smoothness",
+    "worst compactness",
+    "worst concavity",
+    "worst concave points",
+    "worst symmetry",
+    "worst fractal dimension"
+  ],
+  "missing_values": 0,
+  "duplicate_feature_rows": 0,
+  "class_distribution_project_encoding": {
+    "benign_0": 357,
+    "malignant_1": 212
+  },
+  "sklearn_original_encoding": {
+    "malignant": 0,
+    "benign": 1
+  },
+  "project_encoding": {
+    "malignant_positive": 1,
+    "benign_negative": 0
+  }
+}

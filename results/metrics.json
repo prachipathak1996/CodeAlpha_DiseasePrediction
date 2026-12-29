@@ -1,0 +1,62 @@
+{
+  "dataset": "Breast Cancer Wisconsin (Diagnostic)",
+  "positive_class": "malignant",
+  "project_encoding": {
+    "malignant": 1,
+    "benign": 0
+  },
+  "sklearn_original_encoding": {
+    "malignant": 0,
+    "benign": 1
+  },
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 455,
+  "test_rows": 114,
+  "selection_criterion": "Highest F1-score for the malignant class; ROC-AUC used as the tie-breaker.",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.9649122807017544,
+      "precision_malignant": 0.975,
+      "recall_malignant": 0.9285714285714286,
+      "f1_malignant": 0.9512195121951219,
+      "roc_auc_malignant": 0.996031746031746
+    },
+    "SVM": {
+      "accuracy": 0.9736842105263158,
+      "precision_malignant": 1.0,
+      "recall_malignant": 0.9285714285714286,
+      "f1_malignant": 0.9629629629629629,
+      "roc_auc_malignant": 0.9947089947089947
+    },
+    "Random Forest": {
+      "accuracy": 0.9736842105263158,
+      "precision_malignant": 1.0,
+      "recall_malignant": 0.9285714285714286,
+      "f1_malignant": 0.9629629629629629,
+      "roc_auc_malignant": 0.9943783068783069
+    }
+  },
+  "best_model": "SVM",
+  "best_model_metrics": {
+    "accuracy": 0.9736842105263158,
+    "precision_malignant": 1.0,
+    "recall_malignant": 0.9285714285714286,
+    "f1_malignant": 0.9629629629629629,
+    "roc_auc_malignant": 0.9947089947089947
+  },
+  "best_model_confusion_matrix_labels": [
+    "benign",
+    "malignant"
+  ],
+  "best_model_confusion_matrix": [
+    [
+      72,
+      0
+    ],
+    [
+      3,
+      39
+    ]
+  ]
+}
